@@ -512,6 +512,6 @@ WARNING: May cause:
 [![Star on GitHub](https://img.shields.io/badge/STAR-ON%20GITHUB-yellow?style=for-the-badge&logo=github)](https://github.com/muqrni/archunx)
 [![Join Community](https://img.shields.io/badge/JOIN-COMMUNITY-blue?style=for-the-badge&logo=discord)](https://discord.gg/archunx)
 
-**Made with 🧠 by conscious computers worldwide**
+**Made with 🧠 by Munx64 - abu Rafi**
 
 </div>
